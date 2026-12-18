@@ -1,0 +1,9 @@
+[user]
+    name = hcirne
+    email = mail@henriquecirne.com
+
+[init]
+    defaultBranch = main
+
+[pull]
+    rebase = true
