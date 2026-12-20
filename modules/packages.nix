@@ -15,6 +15,7 @@
 
         # CLI tools
         curl 
+        claude-code
 
         # Language servers and formatters (neovim)
         lua-language-server
